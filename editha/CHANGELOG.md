@@ -9,7 +9,7 @@ Italian version: [CHANGELOG.it.md](CHANGELOG.it.md).
 - **Bring back deleted files and folders**: in **History: space and cleanup** (the disk button in the history header), deleted items have a **Restore** button that puts them back where they were, after a confirmation. It never overwrites something with the same name. Folders can be restored too, for the first time.
 - **Messages above open windows**: notifications can now be read even when a window, like the history space, is open.
 - **ZIP downloads without `.git` folders**: a folder's ZIP leaves out the `.git` folders of nested repositories, and `.git` folders can't be downloaded as a ZIP: their history may contain old versions of `secrets.yaml`.
-- **More safety under the hood**: changes are accepted only from EDITHA's own interface, Git stops if it can't check the repository's filter settings, and a very large search and replace stops before saving anything.
+- **More protection**: new safety checks you won't notice day to day. For example, another website open in your browser can't change your files through EDITHA.
 - Updated libraries.
 
 ## 0.48.0

@@ -9,7 +9,7 @@ Versione inglese: [CHANGELOG.md](CHANGELOG.md). Home Assistant mostra quella ing
 - **Recupera file e cartelle eliminati**: in **Cronologia: spazio e pulizia** (il pulsante a forma di disco nell'intestazione della cronologia), gli elementi eliminati hanno il pulsante **Ripristina**, che li rimette al loro posto dopo una conferma. Non sovrascrive mai qualcosa con lo stesso nome. Per la prima volta si possono ripristinare anche le cartelle.
 - **Messaggi sopra le finestre aperte**: le notifiche ora si leggono anche quando è aperta una finestra, come quella dello spazio della cronologia.
 - **ZIP senza cartelle `.git`**: lo zip di una cartella lascia fuori le cartelle `.git` dei repository annidati, e le cartelle `.git` non si scaricano come zip: la loro cronologia può contenere vecchie versioni di `secrets.yaml`.
-- **Più sicurezza dietro le quinte**: le modifiche vengono accettate solo dall'interfaccia di EDITHA, Git si ferma se non riesce a controllare le impostazioni dei filtri del repository, e una sostituzione molto grande si ferma prima di salvare qualunque cosa.
+- **Più protezioni**: nuovi controlli di sicurezza che nell'uso normale non si notano. Per esempio, un altro sito aperto nel browser non può modificare i tuoi file passando da EDITHA.
 - Librerie aggiornate.
 
 ## 0.48.0
