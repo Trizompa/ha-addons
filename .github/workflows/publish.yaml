@@ -57,6 +57,8 @@ jobs:
             --build-arg BUILD_FROM=${{ steps.info.outputs.base }} \
             --build-arg BUILD_VERSION=${{ steps.info.outputs.version }} \
             --build-arg BUILD_ARCH=${{ matrix.arch }} \
+            --provenance=false \
+            --sbom=false \
             --label org.opencontainers.image.source=https://github.com/${{ github.repository }} \
             --tag ${{ steps.info.outputs.image }}:${{ steps.info.outputs.version }} \
             --tag ${{ steps.info.outputs.image }}:latest \
