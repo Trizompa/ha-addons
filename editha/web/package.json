@@ -38,11 +38,11 @@
   },
   "devDependencies": {
     "@eslint/js": "9.39.5",
-    "@playwright/test": "1.65.1",
+    "@playwright/test": "1.65.2",
     "@types/node": "22.20.7",
     "esbuild-wasm": "0.28.2",
     "eslint": "9.39.5",
     "typescript": "5.9.3",
-    "typescript-eslint": "8.74.0"
+    "typescript-eslint": "8.75.0"
   }
 }
