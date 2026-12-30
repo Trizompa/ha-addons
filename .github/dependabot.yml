@@ -1,27 +1,7 @@
-# Dependency updates once a month, grouped to keep the noise low. Major versions (TypeScript,
-# Node.js types, Playwright…) are updated by hand, with the full test suite.
+# Security alerts stay on (repository settings). Routine npm updates are done by hand when a
+# version is prepared, so no update pull requests for npm. GitHub Actions: once a month.
 version: 2
 updates:
-  - package-ecosystem: npm
-    directory: /editha/server
-    schedule:
-      interval: monthly
-    ignore:
-      - dependency-name: "*"
-        update-types: ["version-update:semver-major"]
-    groups:
-      server:
-        patterns: ["*"]
-  - package-ecosystem: npm
-    directory: /editha/web
-    schedule:
-      interval: monthly
-    ignore:
-      - dependency-name: "*"
-        update-types: ["version-update:semver-major"]
-    groups:
-      web:
-        patterns: ["*"]
   - package-ecosystem: github-actions
     directory: /
     schedule:
