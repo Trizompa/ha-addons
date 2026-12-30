@@ -2,6 +2,10 @@
 
 Versione inglese: [CHANGELOG.md](CHANGELOG.md). Home Assistant mostra quella inglese nella finestra di aggiornamento.
 
+## 1.0.1
+
+- Librerie aggiornate, con due correzioni di sicurezza.
+
 ## 1.0.0
 
 **Fuori dalla fase di test**: EDITHA non è più segnata come sperimentale. Grazie a tutti quelli che l'hanno provata e hanno mandato un parere.

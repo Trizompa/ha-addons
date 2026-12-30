@@ -2,6 +2,10 @@
 
 Italian version: [CHANGELOG.it.md](CHANGELOG.it.md).
 
+## 1.0.1
+
+- Updated libraries, including two security fixes.
+
 ## 1.0.0
 
 **Out of testing**: EDITHA is no longer marked as experimental. Thanks to everyone who tried it and sent feedback.
